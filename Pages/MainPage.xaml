@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="jgualotunaTS1.Pages.MainPage"
+             Title="Taller Semana 1">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Taller Semana 1" 
+                   FontSize="24" 
+                   TextColor="Red" 
+                   HorizontalOptions="Center" />
+
+            <Label Text="Formulario de inscripción:" 
+                   FontSize="18" 
+                   TextColor="Blue" />
+
+            <Image Source="logouisrael.jpeg" 
+                   HeightRequest="100" 
+                   HorizontalOptions="Center" />
+
+            <Entry x:Name="entryIdentificacion" 
+                   Placeholder="Identificación: Cédula/RUC/Pasaporte" 
+                   Keyboard="Numeric" />
+
+            <Entry x:Name="entryNombre" 
+                   Placeholder="Nombres" />
+
+            <Entry x:Name="entryApellido" 
+                   Placeholder="Apellidos" />
+
+            <Entry x:Name="entryCorreo" 
+                   Placeholder="Correo electrónico" 
+                   Keyboard="Email" />
+
+            <Entry x:Name="entryConfirmarCorreo" 
+                   Placeholder="Confirmar correo" 
+                   Keyboard="Email" />
+
+            <Button Text="GUARDAR DATOS" 
+                    BackgroundColor="#5B2CFA" 
+                    TextColor="White" 
+                    Clicked="OnGuardarClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
